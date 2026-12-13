@@ -22,6 +22,14 @@ Passionate about bridging enterprise systems with automated AI pipelines. Curren
   *Production-ready, sanitised n8n automation blueprints connecting local LLMs (Ollama) with enterprise webhooks.*
 - [**aspnet-mvc-workflow-starter**](https://github.com/sahil-ambekarr/aspnet-mvc-workflow-starter)  
   *Enterprise-pattern ASP.NET MVC starter demonstrating Repository Pattern, SQL Server optimization, and REST integrations.*
+- [**ai-document-extraction-pipeline**](https://github.com/sahil-ambekarr/ai-document-extraction-pipeline) · [**local-rag-assistant**](https://github.com/sahil-ambekarr/local-rag-assistant) · [**sql-ai-agent-mcp**](https://github.com/sahil-ambekarr/sql-ai-agent-mcp)  
+  *Applied AI tooling for document extraction, local RAG, and MCP-based SQL agents.*
+
+### 🎓 Final-Year Academic Projects (B.E. IT — University of Mumbai)
+
+- [**ethereum-voting-dapp**](https://github.com/sahil-ambekarr/ethereum-voting-dapp)  
+  *Decentralized right-to-recall e-voting platform built with Solidity, Hardhat, Next.js, Ethers.js, and MetaMask.*
+- **IoT Smart Irrigation System** *(NodeMCU, soil & humidity sensors, live monitoring dashboard — source repo to be uploaded separately).*
 
 ---
 
